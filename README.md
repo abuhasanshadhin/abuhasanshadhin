@@ -27,9 +27,9 @@ I'm a PHP Laravel Developer with **4+ years of experience** building large-scale
 
 ## 📊 GitHub Stats
 
-![Abu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abuhasanshadhin&show_icons=true&theme=default&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abuhasanshadhin&layout=compact&theme=default&hide_border=true)
+📊 **545+ contributions** in the last year  
+📈 **12 repositories** with focus on Laravel & PHP  
+💼 Delivered projects for **government & international clients**
 
 ---
 
